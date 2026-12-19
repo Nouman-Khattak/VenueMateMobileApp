@@ -1,0 +1,67 @@
+Analyzing venuemate_mobile...                                   
+
+   info • Unnecessary use of multiple underscores • lib/core/app.dart:51:21 • unnecessary_underscores
+  error • The returned type 'MaterialAppData' isn't returnable from a 'MaterialAppRouterData' function, as required by the closure's context • lib/core/app.dart:51:28 • return_of_invalid_type_from_closure
+   info • Unnecessary use of multiple underscores • lib/core/app.dart:73:22 • unnecessary_underscores
+  error • The returned type 'CupertinoAppData' isn't returnable from a 'CupertinoAppRouterData' function, as required by the closure's context • lib/core/app.dart:73:29 • return_of_invalid_type_from_closure
+  error • Missing concrete implementations of '_$MenuCategory.toJson', 'getter _$MenuCategory.description', 'getter _$MenuCategory.id', and 'getter _$MenuCategory.name' • lib/core/models/menu.dart:7:7 • non_abstract_class_inherits_abstract_member
+  error • Missing concrete implementations of '_$MenuItem.toJson', 'getter _$MenuItem.category', 'getter _$MenuItem.categoryId', 'getter _$MenuItem.description', and 5 more • lib/core/models/menu.dart:18:7 • non_abstract_class_inherits_abstract_member
+  error • Missing concrete implementations of '_$PackageSlot.toJson', 'getter _$PackageSlot.category', 'getter _$PackageSlot.categoryId', 'getter _$PackageSlot.id', and 2 more • lib/core/models/menu.dart:34:7 • non_abstract_class_inherits_abstract_member
+  error • Missing concrete implementations of '_$MenuPackage.toJson', 'getter _$MenuPackage.id', 'getter _$MenuPackage.name', 'getter _$MenuPackage.pricePerHead', and 2 more • lib/core/models/menu.dart:47:7 • non_abstract_class_inherits_abstract_member
+  error • Missing concrete implementations of '_$Venue.toJson', 'getter _$Venue.city', 'getter _$Venue.description', 'getter _$Venue.id', and 3 more • lib/core/models/venue.dart:7:7 • non_abstract_class_inherits_abstract_member
+  error • Missing concrete implementations of '_$Hall.toJson', 'getter _$Hall.capacity', 'getter _$Hall.hallRent', 'getter _$Hall.id', and 3 more • lib/core/models/venue.dart:21:7 • non_abstract_class_inherits_abstract_member
+  error • Undefined class 'VenueRepositoryRef' • lib/core/repositories/venue_repository.dart:125:33 • undefined_class
+  error • Undefined class 'VenuesRef' • lib/core/repositories/venue_repository.dart:130:28 • undefined_class
+  error • Undefined class 'VenueHallsRef' • lib/core/repositories/venue_repository.dart:135:31 • undefined_class
+  error • Undefined class 'VenueMenuDataRef' • lib/core/repositories/venue_repository.dart:144:19 • undefined_class
+   info • The import of 'package:flutter/cupertino.dart' is unnecessary because all of the used elements are also provided by the import of 'package:flutter/material.dart' • lib/features/auth/presentation/login_screen.dart:2:8 • unnecessary_import
+  error • The method 'PlatformButton' isn't defined for the type '_LoginScreenState' • lib/features/auth/presentation/login_screen.dart:109:24 • undefined_method
+   info • Unnecessary use of multiple underscores • lib/features/auth/presentation/login_screen.dart:111:33 • unnecessary_underscores
+   info • Unnecessary use of multiple underscores • lib/features/auth/presentation/login_screen.dart:121:34 • unnecessary_underscores
+  error • The method 'CupertinoButtonData' isn't defined for the type '_LoginScreenState' • lib/features/auth/presentation/login_screen.dart:121:41 • undefined_method
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/features/auth/presentation/login_screen.dart:169:33 • deprecated_member_use
+   info • Unnecessary use of multiple underscores • lib/features/auth/presentation/login_screen.dart:179:23 • unnecessary_underscores
+   info • Unnecessary use of multiple underscores • lib/features/auth/presentation/login_screen.dart:186:24 • unnecessary_underscores
+  error • The method 'PlatformButton' isn't defined for the type '_Step1EventDetails' • lib/features/booking/presentation/booking_wizard_screen.dart:121:11 • undefined_method
+   info • Unnecessary use of multiple underscores • lib/features/booking/presentation/booking_wizard_screen.dart:126:27 • unnecessary_underscores
+  error • The method 'MaterialRaisedButtonData' isn't defined for the type '_Step1EventDetails' • lib/features/booking/presentation/booking_wizard_screen.dart:126:34 • undefined_method
+   info • Unnecessary use of multiple underscores • lib/features/booking/presentation/booking_wizard_screen.dart:134:28 • unnecessary_underscores
+  error • The method 'CupertinoButtonData' isn't defined for the type '_Step1EventDetails' • lib/features/booking/presentation/booking_wizard_screen.dart:134:35 • undefined_method
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/features/booking/presentation/booking_wizard_screen.dart:163:56 • deprecated_member_use
+  error • There's no constant named 'between' in 'MainAxisAlignment' • lib/features/booking/presentation/booking_wizard_screen.dart:166:52 • undefined_enum_constant
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/features/booking/presentation/booking_wizard_screen.dart:302:51 • deprecated_member_use
+  error • There's no constant named 'between' in 'MainAxisAlignment' • lib/features/booking/presentation/booking_wizard_screen.dart:314:62 • undefined_enum_constant
+  error • The method 'PlatformButton' isn't defined for the type '_Step2PackageSelection' • lib/features/booking/presentation/booking_wizard_screen.dart:362:24 • undefined_method
+  error • The method 'PlatformButton' isn't defined for the type '_Step2PackageSelection' • lib/features/booking/presentation/booking_wizard_screen.dart:370:24 • undefined_method
+   info • Unnecessary use of multiple underscores • lib/features/booking/presentation/booking_wizard_screen.dart:373:33 • unnecessary_underscores
+  error • The method 'MaterialRaisedButtonData' isn't defined for the type '_Step2PackageSelection' • lib/features/booking/presentation/booking_wizard_screen.dart:373:40 • undefined_method
+   info • Unnecessary use of multiple underscores • lib/features/booking/presentation/booking_wizard_screen.dart:382:34 • unnecessary_underscores
+  error • The method 'CupertinoButtonData' isn't defined for the type '_Step2PackageSelection' • lib/features/booking/presentation/booking_wizard_screen.dart:382:41 • undefined_method
+  error • There's no constant named 'between' in 'MainAxisAlignment' • lib/features/booking/presentation/booking_wizard_screen.dart:433:58 • undefined_enum_constant
+  error • The method 'PlatformButton' isn't defined for the type '_Step3DishCustomization' • lib/features/booking/presentation/booking_wizard_screen.dart:532:24 • undefined_method
+  error • The method 'PlatformButton' isn't defined for the type '_Step3DishCustomization' • lib/features/booking/presentation/booking_wizard_screen.dart:540:24 • undefined_method
+   info • Unnecessary use of multiple underscores • lib/features/booking/presentation/booking_wizard_screen.dart:543:33 • unnecessary_underscores
+  error • The method 'MaterialRaisedButtonData' isn't defined for the type '_Step3DishCustomization' • lib/features/booking/presentation/booking_wizard_screen.dart:543:40 • undefined_method
+   info • Unnecessary use of multiple underscores • lib/features/booking/presentation/booking_wizard_screen.dart:552:34 • unnecessary_underscores
+  error • The method 'CupertinoButtonData' isn't defined for the type '_Step3DishCustomization' • lib/features/booking/presentation/booking_wizard_screen.dart:552:41 • undefined_method
+  error • The method 'PlatformButton' isn't defined for the type '_Step4Review' • lib/features/booking/presentation/booking_wizard_screen.dart:608:24 • undefined_method
+  error • The method 'PlatformButton' isn't defined for the type '_Step4Review' • lib/features/booking/presentation/booking_wizard_screen.dart:616:24 • undefined_method
+   info • Unnecessary use of multiple underscores • lib/features/booking/presentation/booking_wizard_screen.dart:641:33 • unnecessary_underscores
+  error • The method 'MaterialRaisedButtonData' isn't defined for the type '_Step4Review' • lib/features/booking/presentation/booking_wizard_screen.dart:641:40 • undefined_method
+   info • Unnecessary use of multiple underscores • lib/features/booking/presentation/booking_wizard_screen.dart:650:34 • unnecessary_underscores
+  error • The method 'CupertinoButtonData' isn't defined for the type '_Step4Review' • lib/features/booking/presentation/booking_wizard_screen.dart:650:41 • undefined_method
+  error • There's no constant named 'between' in 'MainAxisAlignment' • lib/features/booking/presentation/booking_wizard_screen.dart:679:44 • undefined_enum_constant
+  error • Invalid constant value • lib/features/booking/presentation/booking_wizard_screen.dart:684:48 • invalid_constant
+  error • The getter 'black' isn't defined for the type 'FontWeight' • lib/features/booking/presentation/booking_wizard_screen.dart:684:59 • undefined_getter
+   info • The import of 'package:flutter/cupertino.dart' is unnecessary because all of the used elements are also provided by the import of 'package:flutter/material.dart' • lib/features/discovery/presentation/discovery_screen.dart:2:8 • unnecessary_import
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/features/discovery/presentation/discovery_screen.dart:93:35 • deprecated_member_use
+  error • The method 'PlatformButton' isn't defined for the type 'ProfileScreen' • lib/features/profile/presentation/profile_screen.dart:22:18 • undefined_method
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/features/profile/presentation/profile_screen.dart:44:45 • deprecated_member_use
+  error • The method 'PlatformButton' isn't defined for the type 'ProfileScreen' • lib/features/profile/presentation/profile_screen.dart:74:22 • undefined_method
+   info • Unnecessary use of multiple underscores • lib/features/profile/presentation/profile_screen.dart:79:31 • unnecessary_underscores
+   info • Unnecessary use of multiple underscores • lib/features/profile/presentation/profile_screen.dart:87:32 • unnecessary_underscores
+  error • The method 'CupertinoButtonData' isn't defined for the type 'ProfileScreen' • lib/features/profile/presentation/profile_screen.dart:87:39 • undefined_method
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. This feature was deprecated after v3.33.0-1.0.pre • lib/features/profile/presentation/profile_screen.dart:88:52 • deprecated_member_use
+warning • Unused import: 'package:venuemate_app/main.dart' • test/widget_test.dart:12:8 • unused_import
+
+63 issues found. (ran in 5.4s)

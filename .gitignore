@@ -1,0 +1,91 @@
+# ----------------------------------------------------------------------------
+# Plan Karo Mobile - GitHub Ignore Policy
+# ----------------------------------------------------------------------------
+
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.build/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+migrate_working_dir/
+
+# IntelliJ related
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# VS Code related
+.vscode/
+!.vscode/extensions.json
+
+# Flutter/Dart/Pub related
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+/build/
+/coverage/
+development_config.json
+
+# Symbolication related
+app.*.symbols
+
+# Obfuscation related
+app.*.map.json
+
+# Android Studio will place build artifacts here
+/android/app/debug
+/android/app/profile
+/android/app/release
+
+# ----------------------------------------------------------------------------
+# SENSITIVE DATA & LOCAL CONFIG - DO NOT COMMIT TO GITHUB
+# ----------------------------------------------------------------------------
+
+# Environment variables
+.env
+.env.*
+*.secret
+
+# Android specific sensitive files
+android/key.properties
+android/local.properties
+android/app/google-services.json
+*.keystore
+*.jks
+
+# iOS specific sensitive files
+ios/Flutter/Generated.xcconfig
+ios/Flutter/flutter_export_environment.sh
+ios/Runner/GoogleService-Info.plist
+
+# ----------------------------------------------------------------------------
+# Platform Specific Exclusions
+# ----------------------------------------------------------------------------
+
+# iOS/macOS
+**/Pods/
+**/DerivedData/
+*-Snapshot.png
+**/Flutter/ephemeral/
+ios/ServiceDefinitions.json
+
+# Windows
+**/windows/flutter/ephemeral/
+
+# Linux
+**/linux/flutter/ephemeral/
+
+# Web
+.web/
